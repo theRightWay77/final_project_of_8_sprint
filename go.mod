@@ -3,6 +3,7 @@ module final_8_sprint
 go 1.21
 
 require (
+	github.com/pelletier/go-toml v1.9.5
 	github.com/stretchr/testify v1.11.1
 	modernc.org/sqlite v1.27.0
 )
