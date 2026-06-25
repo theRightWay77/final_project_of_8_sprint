@@ -1,9 +1,10 @@
-module github.com/hive-bootcamp/go-db-sql-final
+module final_8_sprint
 
 go 1.21
 
 require (
-	github.com/stretchr/testify v1.8.4
+	github.com/pelletier/go-toml v1.9.5
+	github.com/stretchr/testify v1.11.1
 	modernc.org/sqlite v1.27.0
 )
 
